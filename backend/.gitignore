@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+!.env.auth.example
+node_modules/
+coverage/
